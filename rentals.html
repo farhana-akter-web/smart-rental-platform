@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Rentals — Rentora</title><meta name="description" content="Rentora – Smart Rental Platform for Bangladesh">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet"></head>
+<body data-page="rentals">
+<div id="site-header"></div>
+<section class="page-hero"><div class="container">
+<p class="crumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right mx-1 small"></i> All Rentals</p>
+<h1 class="display-5">All Rentals</h1><p class="lead mb-0" style="color:#cfe2ff;max-width:720px">Verified apartments, houses, offices, commercial spaces, cars and bikes across Bangladesh — search, filter and sort by your budget in BDT.</p></div></section>
+
+<section class="py-5"><div class="container"><div class="row g-4">
+<div class="col-lg-3"><aside class="filter-box">
+<h5><i class="fa-solid fa-sliders me-2 text-primary"></i>Filters</h5><hr>
+<label class="fw-bold small text-secondary">LIVE SEARCH</label>
+<input id="fSearch" class="form-control mt-1 mb-3" placeholder="Search area, title…">
+<label class="fw-bold small text-secondary">LOCATION</label>
+<select id="fCity" class="form-select mt-1 mb-3"><option value="all">All Locations</option><option>Dhaka</option><option>Rangpur</option><option>Rajshahi</option><option>Chittagong</option><option>Khulna</option><option>Sylhet</option></select>
+<label class="fw-bold small text-secondary">MAX PRICE</label>
+<input type="range" id="fRange" min="500" max="200000" step="500" value="200000" class="mt-2">
+<div class="fw-bold mb-3" id="fRangeLbl">Up to ৳2,00,000</div>
+<label class="fw-bold small text-secondary">SORT BY</label>
+<select id="fSort" class="form-select mt-1 mb-4"><option value="featured">Featured First</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Highest Rated</option></select>
+<button id="fReset" class="btn-ghost w-100"><i class="fa-solid fa-rotate-left me-2"></i>Reset Filters</button>
+<div class="mt-4 p-3 rounded-4" style="background:var(--sky)"><strong style="color:var(--navy)">Need help choosing?</strong>
+<p class="small text-secondary mb-2">Our team will shortlist rentals for your budget.</p>
+<a class="btn btn-r btn-sm w-100" href="contact.html">Talk to Rentora</a></div>
+</aside></div>
+<div class="col-lg-9"><div class="pill-row mb-4" id="catPills"><button class="pill" data-cat="all">All</button><button class="pill" data-cat="apartment">Apartments</button><button class="pill" data-cat="house">Houses</button><button class="pill" data-cat="office">Offices</button><button class="pill" data-cat="commercial">Commercial</button><button class="pill" data-cat="car">Cars</button><button class="pill" data-cat="bike">Bikes</button></div>
+<div class="d-flex justify-content-between align-items-center mb-3"><span class="fw-bold" id="resultCount"></span>
+<span class="rating-txt"><i class="fa-solid fa-shield-halved text-primary me-1"></i>All listings verified</span></div>
+<div class="row g-4" id="listingGrid"></div></div>
+</div></div></section>
+<div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
